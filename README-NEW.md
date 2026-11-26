@@ -39,7 +39,7 @@
                       WebSockets (Socket.IO)
                             ▼
 ┌──────────────────────────────────────────────────────────────┐
-│              Backend (Express.js + TypeScript)               │
+│              Backend (Express.js + JavaScript)               │
 │                   Modular Architecture                       │
 │                  JWT Auth, RBAC, Rate Limiting               │
 │                                                              │
@@ -64,7 +64,7 @@
 
 - **React 18** — UI library with hooks
 - **Vite** — Lightning-fast build tool and dev server
-- **TypeScript** — Type-safe development
+- **JavaScript** — Type-safe development
 - **Tailwind CSS** — Utility-first styling
 - **Framer Motion** — Smooth, performant animations
 - **Recharts** — Interactive data visualization
@@ -76,7 +76,7 @@
 
 - **Node.js 20** — Runtime environment
 - **Express.js** — Minimal web framework
-- **TypeScript** — Type-safe server code
+- **JavaScript** — Type-safe server code
 - **MongoDB** — NoSQL document database
 - **Mongoose** — ODM with schema validation
 - **Redis** — In-memory caching and sessions
@@ -127,7 +127,7 @@ kubeguardian-ai/
 │   ├── vite.config.ts              # Vite configuration
 │   ├── tailwind.config.js          # Tailwind configuration
 │   ├── postcss.config.js           # PostCSS configuration
-│   ├── tsconfig.json               # TypeScript configuration
+│   ├──                # JavaScript configuration
 │   ├── package.json
 │   └── Dockerfile
 │
@@ -160,7 +160,7 @@ kubeguardian-ai/
 │   │   │   └── redis.ts
 │   │   ├── kubernetes/             # Kubernetes client
 │   │   └── index.ts                # Express app entry
-│   ├── tsconfig.json
+│   ├── 
 │   ├── package.json
 │   └── Dockerfile
 │
@@ -327,7 +327,7 @@ The platform includes:
 - **Session Management** — Redis-backed user sessions
 
 Example roles:
-```typescript
+```javascript
 enum UserRole {
   ADMIN = 'admin',
   DEVSECOPS_ENGINEER = 'devsecops_engineer',

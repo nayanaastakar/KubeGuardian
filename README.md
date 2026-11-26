@@ -1,6 +1,6 @@
 # KubeGuardian AI – Cloud Native DevSecOps Automation Platform
 
-> Enterprise-grade AI-assisted Kubernetes DevSecOps monitoring, security auditing, and approval-based remediation platform. Built on the modern **MERN stack (React 18 + Vite, Express.js + TypeScript, MongoDB)** with native Kubernetes API integration, Trivy security scanning, RBAC analysis, and CIS Benchmark compliance.
+> Enterprise-grade AI-assisted Kubernetes DevSecOps monitoring, security auditing, and approval-based remediation platform. Built on the modern **MERN stack (React 18 + Vite, Express.js + JavaScript, MongoDB)** with native Kubernetes API integration, Trivy security scanning, RBAC analysis, and CIS Benchmark compliance.
 
 ---
 
@@ -86,7 +86,7 @@ Managing enterprise Kubernetes clusters requires continuous security auditing, f
                                     │ REST APIs / Socket.IO
                                     ▼
 ┌────────────────────────────────────────────────────────────────────────┐
-│                   Server (Express.js + TypeScript)                     │
+│                   Server (Express.js + JavaScript)                     │
 │                  JWT Authentication • Rate Limiting                    │
 │                                                                        │
 │ • Cluster Discovery & Safety      • Approval Remediation Engine        │
@@ -156,7 +156,7 @@ npm test
 *Executes Vitest for client stores and Jest for server services (100% pass rate: 24/24 tests passed).*
 
 ### 3. Build Workspaces
-Compile TypeScript for both frontend and backend:
+Compile JavaScript for both frontend and backend:
 ```bash
 npm run build
 ```
